@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Match Calculator ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>❤️ Love Match Calculator ❤️</h1>
+
+    <form id="love-form">
+      <label>Your Name *</label>
+      <input type="text" id="name1" required>
+
+      <label>Partner's Name *</label>
+      <input type="text" id="name2" required>
+
+      <label>Your Birthdate (optional)</label>
+      <input type="date" id="birth1">
+
+      <label>Partner Birthdate (optional)</label>
+      <input type="date" id="birth2">
+
+      <label>Your Zodiac Sign (optional)</label>
+      <select id="zodiac1">
+        <option value="">Select</option>
+        <option>Aries</option><option>Taurus</option><option>Gemini</option><option>Cancer</option>
+        <option>Leo</option><option>Virgo</option><option>Libra</option><option>Scorpio</option>
+        <option>Sagittarius</option><option>Capricorn</option><option>Aquarius</option><option>Pisces</option>
+      </select>
+
+      <label>Partner Zodiac Sign (optional)</label>
+      <select id="zodiac2">
+        <option value="">Select</option>
+        <option>Aries</option><option>Taurus</option><option>Gemini</option><option>Cancer</option>
+        <option>Leo</option><option>Virgo</option><option>Libra</option><option>Scorpio</option>
+        <option>Sagittarius</option><option>Capricorn</option><option>Aquarius</option><option>Pisces</option>
+      </select>
+
+      <button type="submit">Calculate 💘</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>Your Love Match:</h2>
+      <p id="percentage"></p>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
